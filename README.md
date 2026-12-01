@@ -1,13 +1,38 @@
 <h1 align="center">Hi 👋, I'm zay soulayma</h1>
 <h3 align="center">Développeuse tunisienne </h3>
 
-- 🔭 Développement d'une plateforme de gestion de stage [Plateforme de gestion des stages / PFE / PFA](https://github.com/soulaymazay/front-angular)
 
-- 👯 Développement d'une application Mobile Transport en ligne [TADELLI](https://github.com/soulaymazay/transportenligne2)
+- 🤖 **OCR Intelligent – Bayoudh Métal (Projet de Fin d'Études)**
 
-- 🤝 Développement d'une plateforme de NeuraelBey. **plateforme de NeuraelBey**
+  Conception et développement d'un système OCR intelligent intégré à ERPNext pour automatiser le traitement et l'extraction des informations à partir de documents industriels.
 
-- 📫 How to reach me **soulaymazay@gmail.com**
+  - Prétraitement et amélioration des images.
+  - Détection et extraction automatique des textes.
+  - Utilisation de Tesseract OCR et PaddleOCR.
+  - Analyse intelligente des documents avec Claude Vision.
+  - Validation des données extraites et remplissage automatique des formulaires ERPNext.
+
+  **Technologies :** Python, OpenCV, Tesseract OCR, PaddleOCR, Claude Vision, ERPNext, Frappe, JavaScript et MariaDB.
+
+  🔗 [Consulter le projet sur GitHub](https://github.com/soulaymazay/App_OCR_Intelligent)
+
+- 💻 **Plateforme de gestion des stages / PFE / PFA**
+
+  Développement d'une plateforme web dédiée à la gestion et au suivi des stages et des projets de fin d'études.
+
+  🔗 [Consulter le projet sur GitHub](https://github.com/soulaymazay/front-angular)
+
+- 📱 **TADELLI – Application mobile de transport en ligne**
+
+  Développement d'une application mobile permettant de faciliter la réservation et la gestion des services de transport.
+
+  🔗 [Consulter le projet sur GitHub](https://github.com/soulaymazay/transportenligne2)
+
+- 🤝 **Plateforme NeuraelBey**
+
+  Participation au développement d'une plateforme web pour NeuraelBey.
+
+- 📫 Me contacter **soulaymazay@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
